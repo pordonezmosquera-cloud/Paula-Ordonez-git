@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <title>Crear cuenta · Panda Cream</title>
+    <link rel="stylesheet" href="../css/panda-cream.css">
+  </head>
+  <body>
+    <main class="pc-auth">
+      <div class="pc-auth__top"><a class="pc-back-link" href="../index.html">
+  <svg class="lucide lucide-arrow-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+  <span>Volver al inicio</span>
+</a></div>
+      <div class="pc-auth__center">
+        <section class="card-auth" aria-labelledby="titulo">
+          <div class="card-auth__logo" role="img" aria-label="Logo de Panda Cream (pendiente)"><span aria-hidden="true">🐼</span></div>
+          <h1 class="card-auth__title" id="titulo">Crea una cuenta</h1>
+          <p class="card-auth__lead">Únete a Panda Cream y disfruta algo delicioso.</p>
+          <div class="alert alert-danger d-none" id="aviso" role="alert"></div>
+          <form method="post" action="verificar-correo.html" id="form" novalidate>
+            <div class="pc-auth-field">
+              <label class="form-label-auth" for="nombre">Nombre completo</label>
+              <input class="form-control-auth" id="nombre" type="text" autocomplete="name" placeholder="Tu nombre" required>
+            </div>
+            <div class="pc-auth-field">
+              <label class="form-label-auth" for="telefono">Teléfono</label>
+              <input class="form-control-auth" id="telefono" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 000 0000" required>
+            </div>
+            <div class="pc-auth-field">
+              <label class="form-label-auth" for="correo">Correo electrónico</label>
+              <input class="form-control-auth" id="correo" type="email" autocomplete="email" placeholder="tu@correo.com" required>
+            </div>
+            <div class="pc-auth-field">
+              <label class="form-label-auth" for="contrasena">Contraseña</label>
+              <input class="form-control-auth" id="contrasena" type="password" autocomplete="new-password" placeholder="Mínimo 8 caracteres" minlength="8" required>
+            </div>
+            <div class="form-check">
+              <input class="form-check-input" id="consentimiento" type="checkbox">
+              <label class="form-check-label" for="consentimiento">
+                Acepto el tratamiento de mis datos según la <a href="../politica-de-privacidad.html">política de privacidad</a>.
+              </label>
+            </div>
+            <button class="btn btn-primary btn-auth" type="submit">Registrarme</button>
+          </form>
+          <div class="card-auth__links">
+            <a href="iniciar-sesion.html">¿Ya tienes una cuenta? Inicia sesión</a>
+          </div>
+        </section>
+      </div>
+    </main>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <meta name="robots" content="noindex">
+    <title>Pedidos · Panel admin · Panda Cream</title>
+    <link rel="stylesheet" href="../css/panda-cream.css">
+  </head>
+  <body>
+    <div class="pc-admin">
+      <aside class="offcanvas offcanvas-lg offcanvas-start pc-admin-sidebar" tabindex="-1" id="pcAdminSidebar" aria-labelledby="pcAdminSidebarLabel">
+  <div class="offcanvas-header d-lg-none">
+    <h2 class="offcanvas-title h5 mb-0" id="pcAdminSidebarLabel">Panda Cream</h2>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+  </div>
+  <div class="pc-admin-sidebar__body">
+    <a class="pc-admin-brand" href="pedidos.html">
+      <span class="pc-admin-brand__name">Panda Cream</span>
+      <span class="pc-admin-brand__sub">PANEL ADMIN</span>
+    </a>
+    <nav aria-label="Administración">
+      <ul class="nav flex-column pc-admin-nav">
+        <li><a class="nav-link active" href="pedidos.html" aria-current="page"><svg class="lucide lucide-receipt" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V7"></path><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg><span>Pedidos</span></a></li>
+        <li><a class="nav-link" href="menu.html"><svg class="lucide lucide-utensils" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg><span>Menú</span></a></li>
+        <li><a class="nav-link" href="promociones.html"><svg class="lucide lucide-tag" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle></svg><span>Promociones</span></a></li>
+        <li><a class="nav-link" href="horarios.html"><svg class="lucide lucide-calendar-clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 14v2.2l1.6 1"></path><path d="M16 2v3"></path><path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"></path><path d="M3 9h5.859"></path><path d="M8 2v3"></path><circle cx="16" cy="16" r="6"></circle></svg><span>Horarios</span></a></li>
+        <li><a class="nav-link" href="usuarios.html"><svg class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg><span>Usuarios</span></a></li>
+      </ul>
+    </nav>
+    <div class="mt-auto">
+      <a class="nav-link pc-admin-nav__logout" href="index.html"><svg class="lucide lucide-log-out" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg><span>Cerrar sesión</span></a>
+    </div>
+  </div>
+</aside>
+      <main class="pc-admin__main">
+        <div class="pc-admin-topbar d-lg-none">
+  <button class="pc-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcAdminSidebar" aria-controls="pcAdminSidebar" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+  <span class="pc-admin-topbar__title">Panda Cream</span>
+</div>
+        <div class="pc-admin__head">
+          <div>
+            <h1 class="pc-admin__title">Pedidos</h1>
+            <p class="pc-admin__lead" id="ped-lead">Pedidos en tiempo real · actualizado hace 2 s</p>
+          </div>
+        </div>
+
+        <div id="ped-alerta" aria-live="assertive">
+    <div class="pc-alert-new" role="alert">
+      <svg class="lucide lucide-bell-ring" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10.268 21a2 2 0 0 0 3.464 0"></path><path d="M22 8c0-2.3-.8-4.3-2-6"></path><path d="M3.262 15.326A1 1 0 0 0 4 17h16a1 1 0 0 0 .74-1.673C19.41 13.956 18 12.499 18 8A6 6 0 0 0 6 8c0 4.499-1.411 5.956-2.738 7.326"></path><path d="M4 2C2.8 3.7 2 5.7 2 8"></path></svg>
+      <span class="pc-alert-new__text">Nuevo pedido ID-043 · Laura Gómez · $52.000 · Pago por confirmar</span>
+      <span class="pc-alert-new__time" id="alerta-hace">hace 5 s</span>
+      <button type="button" class="pc-alert-new__close" data-cerrar-alerta="ID-043" aria-label="Cerrar aviso"><svg class="lucide lucide-x" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18"></path><path d="m6 6 12 12"></path></svg></button>
+    </div></div>
+
+        <div class="pc-metrics" aria-label="Resumen de hoy">
+          <div class="pc-metric"><p class="pc-metric__label">Nuevos</p><p class="pc-metric__value" id="m-nuevos">1</p></div>
+          <div class="pc-metric"><p class="pc-metric__label">En preparación</p><p class="pc-metric__value" id="m-prep">3</p></div>
+          <div class="pc-metric"><p class="pc-metric__label">En camino</p><p class="pc-metric__value" id="m-camino">1</p></div>
+          <div class="pc-metric"><p class="pc-metric__label">Entregados hoy</p><p class="pc-metric__value" id="m-entregados">2</p></div>
+        </div>
+
+        <div id="ped-mensaje"></div>
+        <div class="pc-admin-split">
+          <section class="pc-table-card" aria-label="Lista de pedidos">
+            <table class="table-admin table-admin--cards">
+              <thead>
+                <tr>
+                  <th scope="col">Pedido</th>
+                  <th scope="col">Cliente</th>
+                  <th scope="col">Entrega</th>
+                  <th scope="col">Total</th>
+                  <th scope="col">Estado</th>
+                </tr>
+              </thead>
+              <tbody id="ped-tabla">
+      <tr data-seleccion="ID-043" class="is-nuevo is-selected">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-043" aria-label="Ver pedido ID-043">ID-043</button></td>
+        <td data-label="Cliente">Laura Gómez</td>
+        <td data-label="Entrega">Domicilio</td>
+        <td data-label="Total" class="table-admin__strong">$52.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--new">Nuevo</span><span class="badge-admin badge-admin--pay">Pago por confirmar</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-042">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-042" aria-label="Ver pedido ID-042">ID-042</button></td>
+        <td data-label="Cliente">Andrés Mora</td>
+        <td data-label="Entrega">Recoger</td>
+        <td data-label="Total" class="table-admin__strong">$17.500</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--prep">En preparación</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-041">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-041" aria-label="Ver pedido ID-041">ID-041</button></td>
+        <td data-label="Cliente">Sofía Ruiz</td>
+        <td data-label="Entrega">Domicilio</td>
+        <td data-label="Total" class="table-admin__strong">$26.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--prep">En preparación</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-040">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-040" aria-label="Ver pedido ID-040">ID-040</button></td>
+        <td data-label="Cliente">Camilo Díaz</td>
+        <td data-label="Entrega">Domicilio</td>
+        <td data-label="Total" class="table-admin__strong">$13.500</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--transit">En camino</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-039">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-039" aria-label="Ver pedido ID-039">ID-039</button></td>
+        <td data-label="Cliente">Valentina P.</td>
+        <td data-label="Entrega">Recoger</td>
+        <td data-label="Total" class="table-admin__strong">$21.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--ok">Entregado</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-038">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-038" aria-label="Ver pedido ID-038">ID-038</button></td>
+        <td data-label="Cliente">Mateo Cruz</td>
+        <td data-label="Entrega">Domicilio</td>
+        <td data-label="Total" class="table-admin__strong">$38.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--ok">Entregado</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-001">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-001" aria-label="Ver pedido ID-001">ID-001</button></td>
+        <td data-label="Cliente">Laura Gómez</td>
+        <td data-label="Entrega">Domicilio</td>
+        <td data-label="Total" class="table-admin__strong">$34.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--prep">En preparación</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-002">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-002" aria-label="Ver pedido ID-002">ID-002</button></td>
+        <td data-label="Cliente">Laura Gómez</td>
+        <td data-label="Entrega">Recoger</td>
+        <td data-label="Total" class="table-admin__strong">$27.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--ok">Entregado</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-004">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-004" aria-label="Ver pedido ID-004">ID-004</button></td>
+        <td data-label="Cliente">Laura Gómez</td>
+        <td data-label="Entrega">Domicilio</td>
+        <td data-label="Total" class="table-admin__strong">$34.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--ok">Entregado</span></div></td>
+      </tr>
+      <tr data-seleccion="ID-003">
+        <td data-label="Pedido"><button type="button" class="pc-row-btn" data-codigo="ID-003" aria-label="Ver pedido ID-003">ID-003</button></td>
+        <td data-label="Cliente">Laura Gómez</td>
+        <td data-label="Entrega">Recoger</td>
+        <td data-label="Total" class="table-admin__strong">$16.000</td>
+        <td data-label="Estado"><div class="pc-badge-stack"><span class="badge-admin badge-admin--cancel">Cancelado</span></div></td>
+      </tr></tbody>
+            </table>
+          </section>
+          <aside class="pc-detail" id="ped-detalle" aria-label="Detalle del pedido" aria-live="polite">
+    <h2 class="pc-detail__title">Pedido ID-043</h2>
+    <div class="pc-detail__meta">
+      <div class="pc-badge-stack"><span class="badge-admin badge-admin--new">Nuevo</span><span class="badge-admin badge-admin--pay">Pago por confirmar</span></div>
+      <span>19 nov. · 1:33 p. m.</span>
+    </div>
+    <p class="pc-detail__label">Cliente</p>
+    <p class="pc-detail__value">Laura Gómez · 300 555 0123</p>
+    <p class="pc-detail__label">Entrega</p>
+    <p class="pc-detail__value">Domicilio · Cra 5 #12-34, Cali</p>
+    <p class="pc-detail__label">Pago</p>
+    <p class="pc-detail__value">Nequi · Pendiente</p>
+    <div class="pc-detail__lines">
+      
+        <div class="pc-detail__line">
+          <span>1× Helado de fresa<small>Fresa, Vainilla · Salsa de chocolate · Oreo</small></span>
+          <span>$10.000</span>
+        </div>
+        <div class="pc-detail__line">
+          <span>2× Malteada de oreo<small>Sin crema batida</small></span>
+          <span>$24.000</span>
+        </div>
+        <div class="pc-detail__line">
+          <span>1× Waffle con frutas</span>
+          <span>$14.000</span>
+        </div>
+    </div>
+    <div class="pc-note-warn mb-2"><svg class="lucide lucide-message-square" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg><p>Nota: Poco azúcar glas en el waffle.</p></div>
+    <p class="pc-detail__total"><span>Total</span><span>$52.000</span></p>
+    <div id="ped-acciones-aviso"></div>
+    <div class="d-grid gap-2">
+      <button type="button" class="btn btn-primary btn-pc">Confirmar pago Nequi</button><button type="button" class="btn btn-primary btn-pc" disabled>Aceptar y preparar</button><p class="fs-13 text-body-secondary mb-1" role="note">Confirma el pago de Nequi antes de aceptar el pedido.</p><button type="button" class="btn btn-outline-primary btn-pc">Rechazar pedido</button><button type="button" class="btn btn-outline-primary btn-pc">Rechazar pago</button>
+    </div>
+    </aside>
+        </div>
+      </main>
+    </div>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

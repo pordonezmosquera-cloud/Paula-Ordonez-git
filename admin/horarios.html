@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <meta name="robots" content="noindex">
+    <title>Horarios · Panel admin · Panda Cream</title>
+    <link rel="stylesheet" href="../css/panda-cream.css">
+  </head>
+  <body>
+    <div class="pc-admin">
+      <aside class="offcanvas offcanvas-lg offcanvas-start pc-admin-sidebar" tabindex="-1" id="pcAdminSidebar" aria-labelledby="pcAdminSidebarLabel">
+  <div class="offcanvas-header d-lg-none">
+    <h2 class="offcanvas-title h5 mb-0" id="pcAdminSidebarLabel">Panda Cream</h2>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+  </div>
+  <div class="pc-admin-sidebar__body">
+    <a class="pc-admin-brand" href="pedidos.html">
+      <span class="pc-admin-brand__name">Panda Cream</span>
+      <span class="pc-admin-brand__sub">PANEL ADMIN</span>
+    </a>
+    <nav aria-label="Administración">
+      <ul class="nav flex-column pc-admin-nav">
+        <li><a class="nav-link" href="pedidos.html"><svg class="lucide lucide-receipt" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V7"></path><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg><span>Pedidos</span></a></li>
+        <li><a class="nav-link" href="menu.html"><svg class="lucide lucide-utensils" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg><span>Menú</span></a></li>
+        <li><a class="nav-link" href="promociones.html"><svg class="lucide lucide-tag" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle></svg><span>Promociones</span></a></li>
+        <li><a class="nav-link active" href="horarios.html" aria-current="page"><svg class="lucide lucide-calendar-clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 14v2.2l1.6 1"></path><path d="M16 2v3"></path><path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"></path><path d="M3 9h5.859"></path><path d="M8 2v3"></path><circle cx="16" cy="16" r="6"></circle></svg><span>Horarios</span></a></li>
+        <li><a class="nav-link" href="usuarios.html"><svg class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg><span>Usuarios</span></a></li>
+      </ul>
+    </nav>
+    <div class="mt-auto">
+      <a class="nav-link pc-admin-nav__logout" href="index.html"><svg class="lucide lucide-log-out" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg><span>Cerrar sesión</span></a>
+    </div>
+  </div>
+</aside>
+      <main class="pc-admin__main">
+        <div class="pc-admin-topbar d-lg-none">
+  <button class="pc-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcAdminSidebar" aria-controls="pcAdminSidebar" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+  <span class="pc-admin-topbar__title">Panda Cream</span>
+</div>
+        <form method="post" action="horarios.html" id="hor-form" novalidate>
+          <div class="pc-admin__head">
+            <div>
+              <h1 class="pc-admin__title">Horarios de atención</h1>
+              <p class="pc-admin__lead">Los pedidos solo se aceptan dentro de este horario.</p>
+            </div>
+            <button type="submit" class="btn btn-primary btn-pc">Guardar cambios</button>
+          </div>
+          <div id="hor-aviso" aria-live="polite"></div>
+
+          <section class="pc-table-card mb-4" aria-label="Horario por día">
+            <table class="table-admin table-admin--cards">
+              <thead>
+                <tr>
+                  <th scope="col">Día</th>
+                  <th scope="col">Estado</th>
+                  <th scope="col">Abre</th>
+                  <th scope="col">Cierra</th>
+                </tr>
+              </thead>
+              <tbody id="hor-tabla">
+      <tr data-dia="0">
+        <td data-label="Día" class="pc-hours__day">Lunes</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-0" data-campo="abierto" checked aria-label="Lunes: abierto">
+            </div>
+            <label for="abierto-0" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Lunes: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Lunes: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr>
+      <tr data-dia="1">
+        <td data-label="Día" class="pc-hours__day">Martes</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-1" data-campo="abierto" checked aria-label="Martes: abierto">
+            </div>
+            <label for="abierto-1" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Martes: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Martes: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr>
+      <tr data-dia="2">
+        <td data-label="Día" class="pc-hours__day">Miércoles</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-2" data-campo="abierto" checked aria-label="Miércoles: abierto">
+            </div>
+            <label for="abierto-2" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Miércoles: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Miércoles: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr>
+      <tr data-dia="3">
+        <td data-label="Día" class="pc-hours__day">Jueves</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-3" data-campo="abierto" checked aria-label="Jueves: abierto">
+            </div>
+            <label for="abierto-3" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Jueves: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Jueves: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr>
+      <tr data-dia="4">
+        <td data-label="Día" class="pc-hours__day">Viernes</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-4" data-campo="abierto" checked aria-label="Viernes: abierto">
+            </div>
+            <label for="abierto-4" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Viernes: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Viernes: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr>
+      <tr data-dia="5">
+        <td data-label="Día" class="pc-hours__day">Sábado</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-5" data-campo="abierto" checked aria-label="Sábado: abierto">
+            </div>
+            <label for="abierto-5" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Sábado: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Sábado: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr>
+      <tr data-dia="6">
+        <td data-label="Día" class="pc-hours__day">Domingo</td>
+        <td data-label="Estado">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="abierto-6" data-campo="abierto" checked aria-label="Domingo: abierto">
+            </div>
+            <label for="abierto-6" class="mb-0">Abierto</label>
+          </div>
+        </td>
+        <td data-label="Abre"><select class="form-select pc-select pc-select--time" data-campo="abre" aria-label="Domingo: abre"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00" selected>2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00">9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+        <td data-label="Cierra"><select class="form-select pc-select pc-select--time" data-campo="cierra" aria-label="Domingo: cierra"><option value="06:00">6:00 a. m.</option><option value="06:30">6:30 a. m.</option><option value="07:00">7:00 a. m.</option><option value="07:30">7:30 a. m.</option><option value="08:00">8:00 a. m.</option><option value="08:30">8:30 a. m.</option><option value="09:00">9:00 a. m.</option><option value="09:30">9:30 a. m.</option><option value="10:00">10:00 a. m.</option><option value="10:30">10:30 a. m.</option><option value="11:00">11:00 a. m.</option><option value="11:30">11:30 a. m.</option><option value="12:00">12:00 p. m.</option><option value="12:30">12:30 p. m.</option><option value="13:00">1:00 p. m.</option><option value="13:30">1:30 p. m.</option><option value="14:00">2:00 p. m.</option><option value="14:30">2:30 p. m.</option><option value="15:00">3:00 p. m.</option><option value="15:30">3:30 p. m.</option><option value="16:00">4:00 p. m.</option><option value="16:30">4:30 p. m.</option><option value="17:00">5:00 p. m.</option><option value="17:30">5:30 p. m.</option><option value="18:00">6:00 p. m.</option><option value="18:30">6:30 p. m.</option><option value="19:00">7:00 p. m.</option><option value="19:30">7:30 p. m.</option><option value="20:00">8:00 p. m.</option><option value="20:30">8:30 p. m.</option><option value="21:00" selected>9:00 p. m.</option><option value="21:30">9:30 p. m.</option><option value="22:00">10:00 p. m.</option><option value="22:30">10:30 p. m.</option><option value="23:00">11:00 p. m.</option><option value="23:30">11:30 p. m.</option></select></td>
+      </tr></tbody>
+            </table>
+          </section>
+
+          <section class="pc-form-card" aria-labelledby="t-cerrado">
+            <h2 class="pc-form-card__title" id="t-cerrado">Mensaje cuando el restaurante está cerrado</h2>
+            <label class="form-label fs-13" for="hor-mensaje">Mensaje que verá el cliente</label>
+            <textarea id="hor-mensaje" class="form-control form-control-soft" rows="3" maxlength="240" required>Estamos cerrados en este momento. Atendemos pedidos de 2:00 p. m. a 9:00 p. m. ¡Vuelve pronto!</textarea>
+            <div class="invalid-feedback">Escribe el mensaje que verá el cliente.</div>
+          </section>
+        </form>
+      </main>
+    </div>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <title>Mis pedidos · Panda Cream</title>
+    <link rel="stylesheet" href="css/panda-cream.css">
+  </head>
+  <body>
+    <nav class="navbar pc-navbar" aria-label="Principal">
+  <div class="pc-navbar__inner">
+    <a class="pc-brand" href="index.html">
+      <span class="pc-brand__name">Panda Cream</span>
+      <span class="pc-brand__sub">HELADERÍA</span>
+    </a>
+    <div class="pc-navbar__right">
+      <div class="offcanvas offcanvas-lg offcanvas-end pc-navbar__menu" tabindex="-1" id="pcNavMenu" aria-labelledby="pcNavMenuLabel">
+        <div class="offcanvas-header d-lg-none">
+          <h2 class="offcanvas-title h5 mb-0" id="pcNavMenuLabel">Menú</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav pc-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link active" href="mis-pedidos.html" aria-current="page">Mis pedidos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pc-navbar__actions">
+        <a class="pc-icon-btn" href="carrito.html" aria-label="Carrito"><svg class="lucide lucide-shopping-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"></path><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"></path><circle cx="18" cy="20" r="2"></circle><circle cx="8" cy="20" r="2"></circle></svg></a>
+        <a class="pc-icon-btn" href="cuenta/iniciar-sesion.html" aria-label="Iniciar sesión"><svg class="lucide lucide-user" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+        <button class="pc-icon-btn pc-navbar__toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcNavMenu" aria-controls="pcNavMenu" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+      </div>
+    </div>
+  </div>
+</nav>
+    <main class="pc-page pc-page--orders">
+      <h1 class="pc-page__title">Mis pedidos</h1>
+      <p class="pc-page__lead">Consulta tus compras y revisa el estado de cada pedido.</p>
+
+      <div id="filtros" class="nav nav-pills pc-tabs mb-4" role="group" aria-label="Filtrar pedidos">
+        <button type="button" class="nav-link active" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="nav-link" data-filtro="en-curso" aria-pressed="false">En curso</button>
+        <button type="button" class="nav-link" data-filtro="entregados" aria-pressed="false">Entregados</button>
+        <button type="button" class="nav-link" data-filtro="cancelados" aria-pressed="false">Cancelados</button>
+      </div>
+
+      <div id="pedidos-lista" class="pc-stack--lg pc-stack" aria-live="polite">
+      <div class="pc-empty">
+        <span class="pc-empty__icon" aria-hidden="true"><svg class="lucide lucide-receipt" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V7"></path><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg></span>
+        <h2 class="pc-empty__title">Aún no tienes pedidos</h2>
+        <p class="pc-empty__text">Cuando hagas tu primer pedido aparecerá aquí.</p>
+        <a class="btn btn-primary btn-pc" href="menu.html">Ver menú</a>
+      </div></div>
+    </main>
+    <footer class="pc-footer">
+  <div class="pc-footer__inner">
+    <div class="pc-footer__brand">
+      <p class="pc-footer__name">Panda Cream</p>
+      <p class="pc-footer__text">Hecho con amor, servido con una sonrisa.</p>
+    </div>
+    <ul class="pc-footer__info">
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      <li><a href="contacto.html">Contáctanos</a></li>
+    </ul>
+    <div class="pc-footer__social">
+      <div class="pc-footer__follow">
+        <p class="pc-footer__name">Síguenos</p>
+        <p class="pc-footer__text">@PandaCream</p>
+      </div>
+      <a href="#" class="pc-footer__text">Instagram</a>
+      <a href="#" class="pc-footer__text">Facebook</a>
+      <a href="#" class="pc-footer__text">Tiktok</a>
+    </div>
+  </div>
+</footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

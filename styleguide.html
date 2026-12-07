@@ -1,0 +1,335 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <title>Sistema de diseño · Panda Cream</title>
+    <link rel="stylesheet" href="css/panda-cream.css">
+    <link rel="stylesheet" href="css/styleguide.css">
+  </head>
+  <body>
+    <main class="container py-5">
+      <header class="mb-5">
+        <h1 class="pc-title-xl">Sistema de diseño · Panda Cream</h1>
+        <p class="pc-subtitle">Tokens y componentes reutilizados en todas las pantallas del flujo.</p>
+      </header>
+
+      <section class="mb-5" aria-labelledby="colores">
+        <h2 id="colores" class="pc-section-title">Colores</h2>
+        <p class="small text-body-secondary">Variables de color: úsalas con $nombre</p>
+        <div class="pc-swatches">
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#FFF9F3" style="--swatch: var(--pc-bg)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Fondo crema</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$bg · #FFF9F3</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#F3DCE5" style="--swatch: var(--pc-rose-soft)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Rosa suave</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$rose-soft · #F3DCE5</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#B65C85" style="--swatch: var(--pc-rose)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Rosa principal</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$rose · #B65C85</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#352B2D" style="--swatch: var(--pc-ink)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Tinta</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$ink · #352B2D</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#E8B96B" style="--swatch: var(--pc-accent)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Amarillo acento</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$accent · #E8B96B</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#7A6A6F" style="--swatch: var(--pc-muted)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Texto secundario</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$muted · #7A6A6F</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#2F7D5B" style="--swatch: var(--pc-ok)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Éxito</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$ok · #2F7D5B</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#B7791F" style="--swatch: var(--pc-warn)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Aviso</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$warn · #B7791F</p>
+          </div>
+          <div class="pc-swatch-item">
+            <div class="pc-swatch" data-hex="#C0392B" style="--swatch: var(--pc-err)"></div>
+            <p class="small fw-semibold mt-2 mb-0">Error</p>
+            <p class="fs-12 text-body-secondary mt-2 mb-0">$err · #C0392B</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="tipografia">
+        <h2 id="tipografia" class="pc-section-title">Tipografía</h2>
+        <p class="small text-body-secondary">Fuente Inter.</p>
+
+        <div class="pc-type-row">
+          <p class="small text-body-secondary">Títulos y encabezados</p>
+          <p class="display-3 fw-bold" data-size="48" data-weight="700">Panda Cream</p>
+          <p class="fs-13 text-body-secondary mb-0">48px · Bold</p>
+        </div>
+        <div class="pc-type-row">
+          <p class="small text-body-secondary">Título de sección</p>
+          <p class="display-6 fw-bold" data-size="32" data-weight="700">Panda Cream</p>
+          <p class="fs-13 text-body-secondary mb-0">32px · Bold</p>
+        </div>
+        <div class="pc-type-row">
+          <p class="small text-body-secondary">Título de tarjeta</p>
+          <p class="fs-22 fw-semibold" data-size="22" data-weight="600">Panda Cream</p>
+          <p class="fs-13 text-body-secondary mb-0">22px · SemiBold</p>
+        </div>
+        <div class="pc-type-row">
+          <p class="small text-body-secondary">Body text</p>
+          <p class="fw-medium" data-size="16" data-weight="500">Panda Cream</p>
+          <p class="fs-13 text-body-secondary mb-0">16px · Medium</p>
+        </div>
+        <div class="pc-type-row">
+          <p class="small text-body-secondary">Texto de botón</p>
+          <p class="fw-bold" data-size="16" data-weight="700">Panda Cream</p>
+          <p class="fs-13 text-body-secondary mb-0">16px · Bold</p>
+        </div>
+      </section>
+
+      <section class="mt-5" aria-labelledby="botones">
+        <h2 id="botones" class="pc-section-title">Botones</h2>
+        <p class="small text-body-secondary">Primario, oscuro y contorno. Cada uno en predeterminado, al pasar el cursor, con foco y deshabilitado.</p>
+        <div class="pc-state-scroll">
+          <div class="pc-state-table">
+            <span></span>
+            <span class="pc-state-table__head">Predeterminado</span>
+            <span class="pc-state-table__head">Al pasar el cursor</span>
+            <span class="pc-state-table__head">Con foco</span>
+            <span class="pc-state-table__head">Deshabilitado</span>
+
+            <span class="pc-state-table__row">Primario</span>
+            <button type="button" class="btn btn-primary btn-pc">Hacer pedido</button>
+            <button type="button" class="btn btn-primary btn-pc pc-is-hover">Hacer pedido</button>
+            <button type="button" class="btn btn-primary btn-pc pc-is-focus">Hacer pedido</button>
+            <button type="button" class="btn btn-primary btn-pc" disabled>Hacer pedido</button>
+
+            <span class="pc-state-table__row">Oscuro</span>
+            <button type="button" class="btn btn-dark btn-pc">Ver menú</button>
+            <button type="button" class="btn btn-dark btn-pc pc-is-hover">Ver menú</button>
+            <button type="button" class="btn btn-dark btn-pc pc-is-focus">Ver menú</button>
+            <button type="button" class="btn btn-dark btn-pc" disabled>Ver menú</button>
+
+            <span class="pc-state-table__row">Contorno</span>
+            <button type="button" class="btn btn-outline-primary btn-pc">Cancelar</button>
+            <button type="button" class="btn btn-outline-primary btn-pc pc-is-hover">Cancelar</button>
+            <button type="button" class="btn btn-outline-primary btn-pc pc-is-focus">Cancelar</button>
+            <button type="button" class="btn btn-outline-primary btn-pc" disabled>Cancelar</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-5" aria-labelledby="formularios">
+        <h2 id="formularios" class="pc-section-title">Formularios y navegación</h2>
+        <p class="small text-body-secondary">Campo de texto, pestañas de categoría y etiquetas de estado.</p>
+
+        <div class="row row-cols-1 row-cols-md-2 g-4 mb-5">
+          <div class="col">
+            <p class="small text-body-secondary mb-2">Predeterminado</p>
+            <div class="pc-field">
+              <label class="form-label" for="campo-predeterminado">Correo electrónico</label>
+              <input id="campo-predeterminado" class="form-control form-control-soft" type="email" placeholder="tu@correo.com">
+            </div>
+          </div>
+          <div class="col">
+            <p class="small text-body-secondary mb-2">Con foco</p>
+            <div class="pc-field">
+              <label class="form-label" for="campo-foco">Correo electrónico</label>
+              <input id="campo-foco" class="form-control form-control-soft pc-is-focus" type="email" placeholder="tu@correo.com">
+            </div>
+          </div>
+          <div class="col">
+            <p class="small text-body-secondary mb-2">Con error</p>
+            <div class="pc-field">
+              <label class="form-label" for="campo-error">Correo electrónico</label>
+              <input id="campo-error" class="form-control form-control-soft is-invalid" type="email" value="ana@correo" aria-describedby="campo-error-msg">
+              <div class="invalid-feedback" id="campo-error-msg">Escribe un correo válido.</div>
+            </div>
+          </div>
+          <div class="col">
+            <p class="small text-body-secondary mb-2">Deshabilitado</p>
+            <div class="pc-field">
+              <label class="form-label" for="campo-deshabilitado">Correo electrónico</label>
+              <input id="campo-deshabilitado" class="form-control form-control-soft" type="email" placeholder="tu@correo.com" disabled>
+            </div>
+          </div>
+        </div>
+
+        <p class="small text-body-secondary mb-2">Pestañas</p>
+        <div class="nav nav-pills pc-tabs mb-5" role="group" aria-label="Ejemplo de pestañas">
+          <button type="button" class="nav-link active" aria-pressed="true">Todos</button>
+          <button type="button" class="nav-link" aria-pressed="false">Copas</button>
+          <button type="button" class="nav-link" disabled>Próximamente</button>
+        </div>
+
+        <p class="small text-body-secondary mb-2">Estados de pedido</p>
+        <div class="d-flex flex-wrap gap-3">
+          <span class="badge-status badge-status--prep">En preparación</span>
+          <span class="badge-status badge-status--ok">Entregado</span>
+          <span class="badge-status badge-status--cancel">Cancelado</span>
+          <span class="badge-status badge-status--new">Nuevo</span>
+          <span class="badge-status badge-status--transit">En camino</span>
+        </div>
+      </section>
+
+      <section class="mt-5" aria-labelledby="tarjetas">
+        <h2 id="tarjetas" class="pc-section-title">Tarjetas</h2>
+        <p class="small text-body-secondary">Tarjeta de producto del menú, disponible y agotada.</p>
+        <div class="row g-4">
+          <div class="col-auto">
+            <p class="small text-body-secondary mb-2">Disponible</p>
+            <article class="card-product">
+              <div class="card-product__media">
+                <div class="card-product__photo" role="img" aria-label="Foto de Fresas con crema (pendiente)">Foto pendiente</div>
+              </div>
+              <h3 class="card-product__title">Fresas con crema</h3>
+              <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+              <div class="card-product__foot">
+                <span class="card-product__price">16.000</span>
+                <button type="button" class="btn btn-primary btn-pc-sm">Agregar</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-auto">
+            <p class="small text-body-secondary mb-2">Agotado</p>
+            <article class="card-product card-product--off">
+              <div class="card-product__media">
+                <div class="card-product__photo" role="img" aria-label="Foto de Malteada de oreo (pendiente)">Foto pendiente</div>
+              </div>
+              <h3 class="card-product__title">Malteada de oreo</h3>
+              <p class="card-product__desc">Malteada espesa de vainilla con galleta oreo triturada.</p>
+              <div class="card-product__foot">
+                <span class="card-product__price">12.000</span>
+                <button type="button" class="btn btn-primary btn-pc-sm" disabled>Agotado</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="mt-5" aria-labelledby="navegacion">
+        <h2 id="navegacion" class="pc-section-title">Navegación y pie de página</h2>
+        <p class="small text-body-secondary">Navbar de 92 px y footer de 106 px a 1440 px. Ambos se incluyen desde parciales.</p>
+        <div class="pc-frame">
+          <nav class="navbar pc-navbar" aria-label="Principal">
+  <div class="pc-navbar__inner">
+    <a class="pc-brand" href="index.html">
+      <span class="pc-brand__name">Panda Cream</span>
+      <span class="pc-brand__sub">HELADERÍA</span>
+    </a>
+    <div class="pc-navbar__right">
+      <div class="offcanvas offcanvas-lg offcanvas-end pc-navbar__menu" tabindex="-1" id="pcNavMenu" aria-labelledby="pcNavMenuLabel">
+        <div class="offcanvas-header d-lg-none">
+          <h2 class="offcanvas-title h5 mb-0" id="pcNavMenuLabel">Menú</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav pc-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="mis-pedidos.html">Mis pedidos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pc-navbar__actions">
+        <a class="pc-icon-btn" href="carrito.html" aria-label="Carrito"><svg class="lucide lucide-shopping-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"></path><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"></path><circle cx="18" cy="20" r="2"></circle><circle cx="8" cy="20" r="2"></circle></svg></a>
+        <a class="pc-icon-btn" href="cuenta/iniciar-sesion.html" aria-label="Iniciar sesión"><svg class="lucide lucide-user" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+        <button class="pc-icon-btn pc-navbar__toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcNavMenu" aria-controls="pcNavMenu" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+      </div>
+    </div>
+  </div>
+</nav>
+          <footer class="pc-footer">
+  <div class="pc-footer__inner">
+    <div class="pc-footer__brand">
+      <p class="pc-footer__name">Panda Cream</p>
+      <p class="pc-footer__text">Hecho con amor, servido con una sonrisa.</p>
+    </div>
+    <ul class="pc-footer__info">
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      <li><a href="contacto.html">Contáctanos</a></li>
+    </ul>
+    <div class="pc-footer__social">
+      <div class="pc-footer__follow">
+        <p class="pc-footer__name">Síguenos</p>
+        <p class="pc-footer__text">@PandaCream</p>
+      </div>
+      <a href="#" class="pc-footer__text">Instagram</a>
+      <a href="#" class="pc-footer__text">Facebook</a>
+      <a href="#" class="pc-footer__text">Tiktok</a>
+    </div>
+  </div>
+</footer>
+        </div>
+      </section>
+
+      <section class="mt-5 mb-5" aria-labelledby="layouts">
+        <h2 id="layouts" class="pc-section-title">Layouts</h2>
+        <p class="small text-body-secondary">Auth: enlace de regreso y contenido centrado. Admin: barra lateral de 260 px.</p>
+        <div class="pc-frame mb-4">
+          <div class="pc-auth pc-auth--frame">
+            <div class="pc-auth__top"><a class="pc-back-link" href="index.html">
+  <svg class="lucide lucide-arrow-left" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg>
+  <span>Volver al inicio</span>
+</a></div>
+            <div class="pc-auth__center">
+              <p class="text-body-secondary mb-0">Tarjeta de acceso (se construye en F3)</p>
+            </div>
+          </div>
+        </div>
+        <div class="pc-frame">
+          <div class="pc-admin pc-admin--frame">
+            <aside class="offcanvas offcanvas-lg offcanvas-start pc-admin-sidebar" tabindex="-1" id="pcAdminSidebar" aria-labelledby="pcAdminSidebarLabel">
+  <div class="offcanvas-header d-lg-none">
+    <h2 class="offcanvas-title h5 mb-0" id="pcAdminSidebarLabel">Panda Cream</h2>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+  </div>
+  <div class="pc-admin-sidebar__body">
+    <a class="pc-admin-brand" href="admin/pedidos.html">
+      <span class="pc-admin-brand__name">Panda Cream</span>
+      <span class="pc-admin-brand__sub">PANEL ADMIN</span>
+    </a>
+    <nav aria-label="Administración">
+      <ul class="nav flex-column pc-admin-nav">
+        <li><a class="nav-link" href="admin/pedidos.html"><svg class="lucide lucide-receipt" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V7"></path><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg><span>Pedidos</span></a></li>
+        <li><a class="nav-link" href="admin/menu.html"><svg class="lucide lucide-utensils" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg><span>Menú</span></a></li>
+        <li><a class="nav-link" href="admin/promociones.html"><svg class="lucide lucide-tag" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle></svg><span>Promociones</span></a></li>
+        <li><a class="nav-link" href="admin/horarios.html"><svg class="lucide lucide-calendar-clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 14v2.2l1.6 1"></path><path d="M16 2v3"></path><path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"></path><path d="M3 9h5.859"></path><path d="M8 2v3"></path><circle cx="16" cy="16" r="6"></circle></svg><span>Horarios</span></a></li>
+        <li><a class="nav-link" href="admin/usuarios.html"><svg class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg><span>Usuarios</span></a></li>
+      </ul>
+    </nav>
+    <div class="mt-auto">
+      <a class="nav-link pc-admin-nav__logout" href="admin/index.html"><svg class="lucide lucide-log-out" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg><span>Cerrar sesión</span></a>
+    </div>
+  </div>
+</aside>
+            <div class="pc-admin__main">
+              <div class="pc-admin-topbar d-lg-none">
+  <button class="pc-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcAdminSidebar" aria-controls="pcAdminSidebar" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+  <span class="pc-admin-topbar__title">Panda Cream</span>
+</div>
+              <h3 class="fw-bold">Pedidos</h3>
+              <p class="text-body-secondary mb-0">Contenido de la pantalla (se construye en F5).</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

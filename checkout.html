@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <title>Finalizar pedido · Panda Cream</title>
+    <link rel="stylesheet" href="css/panda-cream.css">
+  </head>
+  <body>
+    <nav class="navbar pc-navbar" aria-label="Principal">
+  <div class="pc-navbar__inner">
+    <a class="pc-brand" href="index.html">
+      <span class="pc-brand__name">Panda Cream</span>
+      <span class="pc-brand__sub">HELADERÍA</span>
+    </a>
+    <div class="pc-navbar__right">
+      <div class="offcanvas offcanvas-lg offcanvas-end pc-navbar__menu" tabindex="-1" id="pcNavMenu" aria-labelledby="pcNavMenuLabel">
+        <div class="offcanvas-header d-lg-none">
+          <h2 class="offcanvas-title h5 mb-0" id="pcNavMenuLabel">Menú</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav pc-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="menu.html">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="mis-pedidos.html">Mis pedidos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pc-navbar__actions">
+        <a class="pc-icon-btn" href="carrito.html" aria-label="Carrito"><svg class="lucide lucide-shopping-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"></path><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"></path><circle cx="18" cy="20" r="2"></circle><circle cx="8" cy="20" r="2"></circle></svg></a>
+        <a class="pc-icon-btn" href="cuenta/iniciar-sesion.html" aria-label="Iniciar sesión"><svg class="lucide lucide-user" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+        <button class="pc-icon-btn pc-navbar__toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcNavMenu" aria-controls="pcNavMenu" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+      </div>
+    </div>
+  </div>
+</nav>
+    <main class="pc-page">
+      <div class="container">
+        <h1 class="pc-page__title">Finalizar pedido</h1>
+        <p class="pc-page__lead">Completa tus datos, elige entrega y método de pago</p>
+
+        <ol class="pc-stepper" aria-label="Pasos del pedido">
+          <li class="pc-stepper__step is-done"><span class="pc-stepper__num">1</span><span class="pc-stepper__label">Carrito</span></li>
+          <li class="pc-stepper__line" aria-hidden="true"></li>
+          <li class="pc-stepper__step is-active" aria-current="step"><span class="pc-stepper__num">2</span><span class="pc-stepper__label">Datos y entrega</span></li>
+          <li class="pc-stepper__line" aria-hidden="true"></li>
+          <li class="pc-stepper__step"><span class="pc-stepper__num">3</span><span class="pc-stepper__label">Pago</span></li>
+          <li class="pc-stepper__line" aria-hidden="true"></li>
+          <li class="pc-stepper__step"><span class="pc-stepper__num">4</span><span class="pc-stepper__label">Confirmación</span></li>
+        </ol>
+
+        <div id="checkout-cerrado" class="pc-closed mb-4 d-none" role="status">
+          <span class="pc-closed__icon" aria-hidden="true"><svg class="lucide lucide-timer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg></span>
+          <div>
+            <p class="pc-closed__title">Cerrado en este momento</p>
+            <p class="pc-closed__text" id="checkout-cerrado-texto"></p>
+          </div>
+        </div>
+        <div id="checkout-error" class="alert alert-danger d-none" role="alert" tabindex="-1"></div>
+
+        <div id="checkout-vacio" class="pc-empty d-none">
+          <span class="pc-empty__icon" aria-hidden="true"><svg class="lucide lucide-shopping-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"></path><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"></path><circle cx="18" cy="20" r="2"></circle><circle cx="8" cy="20" r="2"></circle></svg></span>
+          <h2 class="pc-empty__title">Tu carrito está vacío</h2>
+          <p class="pc-empty__text">Agrega productos para poder finalizar tu pedido.</p>
+          <a class="btn btn-primary btn-pc" href="menu.html">Ver menú</a>
+        </div>
+
+        <form method="post" action="pedido-confirmado.html" id="checkout-form" class="pc-split" novalidate>
+          <div class="pc-stack--lg pc-stack">
+            <p id="checkout-invitado" class="text-body-secondary mb-0">
+              Estás pidiendo como invitado. <a href="cuenta/iniciar-sesion.html">Inicia sesión</a> para guardar tus datos.
+            </p>
+
+            <section class="pc-card" aria-labelledby="t-datos">
+              <h2 class="pc-card__title" id="t-datos">Tus datos</h2>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label" for="co-nombre">Nombre</label>
+                  <input id="co-nombre" name="nombre" class="form-control form-control-soft" type="text" placeholder="Nombre completo" autocomplete="name" required maxlength="80">
+                  <div class="invalid-feedback">Escribe tu nombre completo.</div>
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label" for="co-telefono">Teléfono</label>
+                  <input id="co-telefono" name="telefono" class="form-control form-control-soft" type="tel" inputmode="numeric" placeholder="3XX XXX XXXX" autocomplete="tel-national" required maxlength="13">
+                  <div class="invalid-feedback">Escribe un teléfono de 10 dígitos.</div>
+                </div>
+              </div>
+            </section>
+
+            <section class="pc-card" aria-labelledby="t-entrega">
+              <h2 class="pc-card__title" id="t-entrega">Tipo de entrega</h2>
+              <div class="pc-options mb-3">
+                <div>
+                  <input type="radio" class="btn-check" name="entrega" id="co-domicilio" value="domicilio" checked autocomplete="off">
+                  <label class="pc-option" for="co-domicilio">
+                    <span class="pc-option__icon" aria-hidden="true"><svg class="lucide lucide-bike" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"></circle><circle cx="5.5" cy="17.5" r="3.5"></circle><circle cx="15" cy="5" r="1"></circle><path d="M12 17.5V14l-3-3 4-3 2 3h2"></path></svg></span>
+                    <span><span class="pc-option__title">Domicilio</span><span class="pc-option__sub" id="co-domicilio-sub">Llega a tu puerta · $4.000</span></span>
+                  </label>
+                </div>
+                <div>
+                  <input type="radio" class="btn-check" name="entrega" id="co-recoger" value="recoger" autocomplete="off">
+                  <label class="pc-option" for="co-recoger">
+                    <span class="pc-option__icon" aria-hidden="true"><svg class="lucide lucide-store" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"></path><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"></path><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"></path></svg></span>
+                    <span><span class="pc-option__title">Recoger en el restaurante</span><span class="pc-option__sub">Listo en ~20 min · Sin costo</span></span>
+                  </label>
+                </div>
+              </div>
+              <div id="co-direccion-grupo">
+                <label class="form-label" for="co-direccion">Dirección completa</label>
+                <input id="co-direccion" name="direccion" class="form-control form-control-soft" type="text" placeholder="Calle, número, barrio y referencias" autocomplete="street-address" maxlength="200" required>
+                <div class="invalid-feedback">Escribe la dirección completa para el domicilio.</div>
+              </div>
+            </section>
+
+            <section class="pc-card" aria-labelledby="t-pago">
+              <h2 class="pc-card__title" id="t-pago">Método de pago</h2>
+              <div class="pc-options pc-options--3">
+                <div>
+                  <input type="radio" class="btn-check" name="pago" id="co-efectivo" value="efectivo" autocomplete="off">
+                  <label class="pc-option" for="co-efectivo">
+                    <span class="pc-option__icon" aria-hidden="true"><svg class="lucide lucide-banknote" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="20" height="12" x="2" y="6" rx="2"></rect><circle cx="12" cy="12" r="2"></circle><path d="M6 12h.01M18 12h.01"></path></svg></span>
+                    <span><span class="pc-option__title">Efectivo</span><span class="pc-option__sub">Paga al recibir</span></span>
+                  </label>
+                </div>
+                <div>
+                  <input type="radio" class="btn-check" name="pago" id="co-nequi" value="nequi" checked autocomplete="off">
+                  <label class="pc-option" for="co-nequi">
+                    <span class="pc-option__icon" aria-hidden="true"><svg class="lucide lucide-smartphone" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2" ry="2"></rect><path d="M12 18h.01"></path></svg></span>
+                    <span><span class="pc-option__title">Nequi</span><span class="pc-option__sub">Transfiere antes de enviar</span></span>
+                  </label>
+                </div>
+                <div>
+                  <input type="radio" class="btn-check" name="pago" id="co-contra" value="contraentrega" autocomplete="off">
+                  <label class="pc-option" for="co-contra">
+                    <span class="pc-option__icon" aria-hidden="true"><svg class="lucide lucide-hand-coins" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 15h2a2 2 0 1 0 0-4h-3c-.6 0-1.1.2-1.4.6L3 17"></path><path d="m7 21 1.6-1.4c.3-.4.8-.6 1.4-.6h4c1.1 0 2.1-.4 2.8-1.2l4.6-4.4a2 2 0 0 0-2.75-2.91l-4.2 3.9"></path><path d="m2 16 6 6"></path><circle cx="16" cy="9" r="2.9"></circle><circle cx="6" cy="5" r="3"></circle></svg></span>
+                    <span><span class="pc-option__title">Contra entrega</span><span class="pc-option__sub">Datáfono o efectivo</span></span>
+                  </label>
+                </div>
+              </div>
+              <div class="pc-note-info" id="co-pago-nota" role="status">
+                <svg class="lucide lucide-info" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>
+                <div id="co-pago-texto"><p>Transfiere el total al Nequi <strong>300 123 4567</strong> (Panda Cream) y conserva el comprobante.</p>
+      <small>Empezamos a preparar tu pedido cuando confirmemos tu pago.</small><small>Número de ejemplo: pendiente de confirmar con el negocio.</small></div>
+              </div>
+            </section>
+
+            <section class="pc-card" aria-labelledby="t-notas">
+              <div class="d-flex justify-content-between align-items-baseline mb-3">
+                <h2 class="pc-card__title mb-0" id="t-notas">Notas del pedido (opcional)</h2>
+                <span class="pc-counter" id="co-contador" aria-hidden="true">0/200</span>
+              </div>
+              <label class="visually-hidden" for="co-notas">Notas del pedido</label>
+              <textarea id="co-notas" name="notas" class="form-control form-control-soft" rows="3" maxlength="200" placeholder="Instrucciones o aclaraciones..."></textarea>
+            </section>
+
+            <section class="pc-card" aria-labelledby="t-consent">
+              <h2 class="pc-card__title" id="t-consent">Autorización de datos</h2>
+              <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="co-consentimiento" name="consentimiento" required>
+                <label class="form-check-label" for="co-consentimiento">
+                  Autorizo el tratamiento de mis datos personales para gestionar este pedido, según la
+                  <a href="politica-de-privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.
+                </label>
+                <div class="invalid-feedback">Necesitamos tu autorización para procesar el pedido.</div>
+              </div>
+            </section>
+          </div>
+
+          <aside class="pc-card pc-aside pc-aside--sticky" aria-labelledby="t-resumen">
+            <h2 class="pc-summary__title" id="t-resumen">Resumen del pedido</h2>
+            <div id="co-lineas"><p class="pc-summary__row"><span class="pc-summary__label">1× Fresas con crema</span><span class="pc-summary__value">$16.000</span></p></div>
+            <hr class="pc-summary__sep">
+            <p class="pc-summary__row"><span class="pc-summary__label">Domicilio</span><span class="pc-summary__value" id="co-resumen-domicilio">$4.000</span></p>
+            <p class="pc-summary__total"><span>Total</span><span id="co-resumen-total">$20.000</span></p>
+            <button type="submit" class="btn btn-primary btn-pc w-100" id="co-confirmar">Confirmar pedido</button>
+            <p class="pc-summary__hint">Al confirmar generaremos tu número de pedido.</p>
+          </aside>
+        </form>
+      </div>
+    </main>
+    <footer class="pc-footer">
+  <div class="pc-footer__inner">
+    <div class="pc-footer__brand">
+      <p class="pc-footer__name">Panda Cream</p>
+      <p class="pc-footer__text">Hecho con amor, servido con una sonrisa.</p>
+    </div>
+    <ul class="pc-footer__info">
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      <li><a href="contacto.html">Contáctanos</a></li>
+    </ul>
+    <div class="pc-footer__social">
+      <div class="pc-footer__follow">
+        <p class="pc-footer__name">Síguenos</p>
+        <p class="pc-footer__text">@PandaCream</p>
+      </div>
+      <a href="#" class="pc-footer__text">Instagram</a>
+      <a href="#" class="pc-footer__text">Facebook</a>
+      <a href="#" class="pc-footer__text">Tiktok</a>
+    </div>
+  </div>
+</footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

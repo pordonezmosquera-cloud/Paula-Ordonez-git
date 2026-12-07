@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <meta name="robots" content="noindex">
+    <title>Usuarios · Panel admin · Panda Cream</title>
+    <link rel="stylesheet" href="../css/panda-cream.css">
+  </head>
+  <body>
+    <div class="pc-admin">
+      <aside class="offcanvas offcanvas-lg offcanvas-start pc-admin-sidebar" tabindex="-1" id="pcAdminSidebar" aria-labelledby="pcAdminSidebarLabel">
+  <div class="offcanvas-header d-lg-none">
+    <h2 class="offcanvas-title h5 mb-0" id="pcAdminSidebarLabel">Panda Cream</h2>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+  </div>
+  <div class="pc-admin-sidebar__body">
+    <a class="pc-admin-brand" href="pedidos.html">
+      <span class="pc-admin-brand__name">Panda Cream</span>
+      <span class="pc-admin-brand__sub">PANEL ADMIN</span>
+    </a>
+    <nav aria-label="Administración">
+      <ul class="nav flex-column pc-admin-nav">
+        <li><a class="nav-link" href="pedidos.html"><svg class="lucide lucide-receipt" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 17V7"></path><path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4H8"></path><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"></path></svg><span>Pedidos</span></a></li>
+        <li><a class="nav-link" href="menu.html"><svg class="lucide lucide-utensils" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"></path><path d="M7 2v20"></path><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"></path></svg><span>Menú</span></a></li>
+        <li><a class="nav-link" href="promociones.html"><svg class="lucide lucide-tag" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.586 2.586A2 2 0 0 0 11.172 2H4a2 2 0 0 0-2 2v7.172a2 2 0 0 0 .586 1.414l8.704 8.704a2.426 2.426 0 0 0 3.42 0l6.58-6.58a2.426 2.426 0 0 0 0-3.42z"></path><circle cx="7.5" cy="7.5" r=".5" fill="currentColor"></circle></svg><span>Promociones</span></a></li>
+        <li><a class="nav-link" href="horarios.html"><svg class="lucide lucide-calendar-clock" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 14v2.2l1.6 1"></path><path d="M16 2v3"></path><path d="M21 7.338V5a2 2 0 00-2-2H5a2 2 0 00-2 2v14a2 2 0 002 2h2.338"></path><path d="M3 9h5.859"></path><path d="M8 2v3"></path><circle cx="16" cy="16" r="6"></circle></svg><span>Horarios</span></a></li>
+        <li><a class="nav-link active" href="usuarios.html" aria-current="page"><svg class="lucide lucide-users" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg><span>Usuarios</span></a></li>
+      </ul>
+    </nav>
+    <div class="mt-auto">
+      <a class="nav-link pc-admin-nav__logout" href="index.html"><svg class="lucide lucide-log-out" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 17 5-5-5-5"></path><path d="M21 12H9"></path><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path></svg><span>Cerrar sesión</span></a>
+    </div>
+  </div>
+</aside>
+      <main class="pc-admin__main">
+        <div class="pc-admin-topbar d-lg-none">
+  <button class="pc-icon-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcAdminSidebar" aria-controls="pcAdminSidebar" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+  <span class="pc-admin-topbar__title">Panda Cream</span>
+</div>
+        <div class="pc-admin__head">
+          <div>
+            <h1 class="pc-admin__title">Usuarios</h1>
+            <p class="pc-admin__lead">Quién puede entrar al panel y con qué rol. Solo el owner ve esta pantalla.</p>
+          </div>
+          <button type="button" class="btn btn-primary btn-pc" id="usr-nuevo">+ Agregar usuario</button>
+        </div>
+        <div id="usr-aviso" aria-live="polite"></div>
+
+        <section class="pc-table-card mb-3" aria-label="Usuarios del panel">
+          <table class="table-admin table-admin--cards">
+            <thead>
+              <tr>
+                <th scope="col">Usuario</th>
+                <th scope="col">Rol</th>
+                <th scope="col">Acceso</th>
+              </tr>
+            </thead>
+            <tbody id="usr-tabla">
+      <tr>
+        <td data-label="Usuario"><strong>Administrador (ejemplo)</strong><br><span class="text-body-secondary fs-13">admin@pandacream.co</span></td>
+        <td data-label="Rol">
+          <select class="form-select pc-select" data-rol="admin@pandacream.co" aria-label="Rol de admin@pandacream.co">
+            <option value="operador">Operador</option><option value="admin">Admin</option><option value="owner" selected>Owner</option>
+          </select>
+        </td>
+        <td data-label="Acceso">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="act-admin@pandacream.co" data-activo="admin@pandacream.co" checked disabled aria-label="Acceso de admin@pandacream.co">
+            </div>
+            <label for="act-admin@pandacream.co" class="mb-0">Activo</label>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td data-label="Usuario"><strong>Operador (ejemplo)</strong><br><span class="text-body-secondary fs-13">operador@pandacream.co</span></td>
+        <td data-label="Rol">
+          <select class="form-select pc-select" data-rol="operador@pandacream.co" aria-label="Rol de operador@pandacream.co">
+            <option value="operador" selected>Operador</option><option value="admin">Admin</option><option value="owner">Owner</option>
+          </select>
+        </td>
+        <td data-label="Acceso">
+          <div class="pc-hours__state">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox" role="switch" id="act-operador@pandacream.co" data-activo="operador@pandacream.co" checked aria-label="Acceso de operador@pandacream.co">
+            </div>
+            <label for="act-operador@pandacream.co" class="mb-0">Activo</label>
+          </div>
+        </td>
+      </tr></tbody>
+          </table>
+        </section>
+        <p class="pc-req-note">Operador: pedidos. Admin: pedidos, menú, promociones y horarios. Owner: todo, incluido este listado. Datos de ejemplo hasta conectar Supabase (B2).</p>
+      </main>
+    </div>
+
+    <div class="modal fade pc-modal-confirm" id="modal-usr" tabindex="-1" aria-labelledby="modal-usr-titulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered" style="max-width: 520px">
+        <form method="post" action="usuarios.html" class="modal-content" id="usr-form" novalidate>
+          <div class="modal-body">
+            <h2 class="h5 fw-bold mb-3" id="modal-usr-titulo">Agregar usuario</h2>
+            <div class="mb-3">
+              <label class="form-label fs-13" for="usr-correo">Correo *</label>
+              <input id="usr-correo" class="form-control form-control-soft" type="email" autocomplete="off" required>
+              <div class="invalid-feedback">Escribe un correo válido.</div>
+            </div>
+            <div class="mb-3">
+              <label class="form-label fs-13" for="usr-nombre">Nombre</label>
+              <input id="usr-nombre" class="form-control form-control-soft" type="text" autocomplete="off" maxlength="80">
+            </div>
+            <div class="mb-3">
+              <label class="form-label fs-13" for="usr-rol">Rol *</label>
+              <select id="usr-rol" class="form-select form-control-soft">
+                <option value="operador" selected>Operador</option>
+                <option value="admin">Admin</option>
+                <option value="owner">Owner</option>
+              </select>
+            </div>
+            <div>
+              <label class="form-label fs-13" for="usr-clave">Contraseña inicial *</label>
+              <input id="usr-clave" class="form-control form-control-soft" type="password" autocomplete="new-password" minlength="8" required>
+              <div class="invalid-feedback" id="usr-clave-error">Mínimo 8 caracteres.</div>
+            </div>
+            <div class="invalid-feedback d-block mt-2" id="usr-error" role="alert"></div>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-outline-primary btn-pc" data-bs-dismiss="modal">Cancelar</button>
+            <button type="submit" class="btn btn-primary btn-pc">Crear usuario</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+  <script src="../js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

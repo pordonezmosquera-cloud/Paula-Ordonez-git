@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <title>Menú · Panda Cream</title>
+    <link rel="stylesheet" href="css/panda-cream.css">
+  </head>
+  <body>
+    <nav class="navbar pc-navbar" aria-label="Principal">
+  <div class="pc-navbar__inner">
+    <a class="pc-brand" href="index.html">
+      <span class="pc-brand__name">Panda Cream</span>
+      <span class="pc-brand__sub">HELADERÍA</span>
+    </a>
+    <div class="pc-navbar__right">
+      <div class="offcanvas offcanvas-lg offcanvas-end pc-navbar__menu" tabindex="-1" id="pcNavMenu" aria-labelledby="pcNavMenuLabel">
+        <div class="offcanvas-header d-lg-none">
+          <h2 class="offcanvas-title h5 mb-0" id="pcNavMenuLabel">Menú</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar menú"></button>
+        </div>
+        <div class="offcanvas-body">
+          <ul class="navbar-nav pc-nav-links">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" href="menu.html" aria-current="page">Menú</a></li>
+            <li class="nav-item"><a class="nav-link" href="mis-pedidos.html">Mis pedidos</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="pc-navbar__actions">
+        <a class="pc-icon-btn" href="carrito.html" aria-label="Carrito"><svg class="lucide lucide-shopping-cart" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m2.05 2.05 1.099-.028a1 1 0 0 1 1.008.815l2.69 14.347A1 1 0 0 0 7.83 18H18"></path><path d="M4.563 5h16.435a1 1 0 0 1 .981 1.204l-1.026 6.226A2 2 0 0 1 18.962 14H6.25"></path><circle cx="18" cy="20" r="2"></circle><circle cx="8" cy="20" r="2"></circle></svg></a>
+        <a class="pc-icon-btn" href="cuenta/iniciar-sesion.html" aria-label="Iniciar sesión"><svg class="lucide lucide-user" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg></a>
+        <button class="pc-icon-btn pc-navbar__toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#pcNavMenu" aria-controls="pcNavMenu" aria-label="Abrir menú"><svg class="lucide lucide-menu" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button>
+      </div>
+    </div>
+  </div>
+</nav>
+    <main>
+      <section id="hero-menu" class="pc-banner">
+        <div class="container">
+          <div class="row align-items-center gy-4">
+            <div class="col-lg-7">
+              <h1 class="pc-banner__title">Algo delicioso te espera</h1>
+              <p class="pc-banner__lead">Elige tu antojo favorito y déjanos endulzar tu día.</p>
+              <a class="btn pc-btn-light btn-pc" href="#menu-titulo">Explorar productos</a>
+            </div>
+            <div class="col-lg-5">
+              <div class="pc-banner__mascota" role="img" aria-label="Mascota de Panda Cream (pendiente)"><span aria-hidden="true">🐼</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container pt-4 pb-5 pc-menu" aria-labelledby="menu-titulo">
+        <div id="closed-banner" class="pc-closed mb-4 d-none" role="status">
+          <span class="pc-closed__icon" aria-hidden="true"><svg class="lucide lucide-timer" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="10" x2="14" y1="2" y2="2"></line><line x1="12" x2="15" y1="14" y2="11"></line><circle cx="12" cy="14" r="8"></circle></svg></span>
+          <div>
+            <p class="pc-closed__title">Cerrado en este momento</p>
+            <p class="pc-closed__text" id="closed-text"></p>
+          </div>
+          <span class="pc-closed__chip" id="closed-chip"></span>
+        </div>
+
+        <h2 id="menu-titulo" class="fw-bold mb-4">Nuestro menú</h2>
+
+        <div id="chips" class="nav nav-pills pc-tabs mb-4" role="group" aria-label="Categorías">
+          <button type="button" class="nav-link active" aria-pressed="true">Todos</button>
+          <button type="button" class="nav-link" aria-pressed="false">Copas</button>
+          <button type="button" class="nav-link" aria-pressed="false">Malteadas</button>
+          <button type="button" class="nav-link" aria-pressed="false">Helados</button>
+          <button type="button" class="nav-link" aria-pressed="false">Waffles</button>
+        </div>
+
+        <div id="menu-grid" class="row row-cols-1 row-cols-sm-2 row-cols-xl-4 g-4">
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Fresas con crema">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Fresas con crema</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">16.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Copa de Oreo">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Copa de Oreo</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">12.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Malteada de fresa">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Malteada de fresa</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">18.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Brownie con helado">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Brownie con helado</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">15.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Copa tropical">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Copa tropical</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">17.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Waffle con frutas">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Waffle con frutas</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">14.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Helado de vainilla">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Helado de vainilla</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">9.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Malteada de oreo">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Malteada de oreo</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">12.000</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="card-product">
+        <div class="card-product__media">
+          <div class="card-product__photo" role="img" aria-label="Foto pendiente de Helado de fresa">Foto pendiente</div>
+        </div>
+        <h3 class="card-product__title">Helado de fresa</h3>
+        <p class="card-product__desc">Deliciosas fresas frescas acompañadas de una suave y cremosa combinación de crema dulce.</p>
+        <div class="card-product__foot">
+          <span class="card-product__price">8.500</span>
+          <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+        </div>
+      </article>
+    </div></div>
+      </section>
+
+      <section id="mas-formas" class="container pb-5" aria-labelledby="mas-formas-titulo">
+        <h2 id="mas-formas-titulo" class="fw-bold">Más formas de disfrutar</h2>
+        <p class="text-body-secondary mb-4">Un pequeño capricho puede alegrarte el día.</p>
+        <div id="mas-formas-grid" class="row row-cols-1 row-cols-md-3 g-4">
+    <div class="col">
+      <article class="pc-extra">
+        <div class="pc-extra__top" aria-hidden="true">🍍</div>
+        <div class="pc-extra__body">
+          <h3 class="pc-extra__title">Ensalada de frutas</h3>
+          <p class="pc-extra__desc">Frutas frescas, crema y queso.</p>
+          <div class="pc-extra__foot">
+            <span class="pc-extra__price">$ 27.000</span>
+            <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="pc-extra">
+        <div class="pc-extra__top" aria-hidden="true">🥤</div>
+        <div class="pc-extra__body">
+          <h3 class="pc-extra__title">Malteada de fresa</h3>
+          <p class="pc-extra__desc">Cremosa, con helado, leche y fresas frescas.</p>
+          <div class="pc-extra__foot">
+            <span class="pc-extra__price">$ 18.000</span>
+            <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="col">
+      <article class="pc-extra">
+        <div class="pc-extra__top" aria-hidden="true">🍪</div>
+        <div class="pc-extra__body">
+          <h3 class="pc-extra__title">Copa de Oreo</h3>
+          <p class="pc-extra__desc">Helado, trozos de Oreo, crema y chocolate.</p>
+          <div class="pc-extra__foot">
+            <span class="pc-extra__price">$ 12.000</span>
+            <button type="button" class="btn btn-primary btn-pc-sm" data-bs-toggle="modal" data-bs-target="#modal-producto">Agregar</button>
+          </div>
+        </div>
+      </article>
+    </div></div>
+      </section>
+    </main>
+
+    <div class="modal fade" id="modal-producto" tabindex="-1" aria-labelledby="modal-titulo" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered pc-modal">
+        <div class="modal-content">
+          <div class="modal-header">
+            <div>
+              <h2 class="pc-modal__title" id="modal-titulo">Helado de fresa</h2>
+              <p class="pc-modal__base" id="modal-precio-base">Precio base $8.500</p>
+            </div>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+          </div>
+          <div class="modal-body">
+            <div id="modal-grupos">
+          <fieldset class="pc-group">
+            <legend class="pc-group__title">Sabores <small class="pc-group__hint">Elige hasta 2</small></legend>
+            <div class="pc-chips">
+            <input type="checkbox" class="btn-check" id="sabores-fresa" name="sabores" value="fresa" data-extra="0" data-max="2" checked autocomplete="off">
+            <label class="pc-chip" for="sabores-fresa">Fresa</label>
+            <input type="checkbox" class="btn-check" id="sabores-vainilla" name="sabores" value="vainilla" data-extra="0" data-max="2" checked autocomplete="off">
+            <label class="pc-chip" for="sabores-vainilla">Vainilla</label>
+            <input type="checkbox" class="btn-check" id="sabores-chocolate" name="sabores" value="chocolate" data-extra="0" data-max="2" autocomplete="off">
+            <label class="pc-chip" for="sabores-chocolate">Chocolate</label>
+            <input type="checkbox" class="btn-check" id="sabores-mora" name="sabores" value="mora" data-extra="0" data-max="2" autocomplete="off">
+            <label class="pc-chip" for="sabores-mora">Mora</label>
+            <input type="checkbox" class="btn-check" id="sabores-arequipe" name="sabores" value="arequipe" data-extra="0" data-max="2" autocomplete="off">
+            <label class="pc-chip" for="sabores-arequipe">Arequipe</label>
+            </div>
+          </fieldset>
+          <fieldset class="pc-group">
+            <legend class="pc-group__title">Salsas <small class="pc-group__hint">Selección múltiple</small></legend>
+            <div class="pc-chips">
+            <input type="checkbox" class="btn-check" id="salsas-chocolate" name="salsas" value="chocolate" data-extra="0" data-max="" checked autocomplete="off">
+            <label class="pc-chip" for="salsas-chocolate">Chocolate</label>
+            <input type="checkbox" class="btn-check" id="salsas-caramelo" name="salsas" value="caramelo" data-extra="1000" data-max="" autocomplete="off">
+            <label class="pc-chip" for="salsas-caramelo">Caramelo <span class="pc-chip__extra">+$1.000</span></label>
+            <input type="checkbox" class="btn-check" id="salsas-fresa" name="salsas" value="fresa" data-extra="1000" data-max="" autocomplete="off">
+            <label class="pc-chip" for="salsas-fresa">Fresa <span class="pc-chip__extra">+$1.000</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="pc-group">
+            <legend class="pc-group__title">Toppings <small class="pc-group__hint">Selección múltiple</small></legend>
+            <div class="pc-chips">
+            <input type="checkbox" class="btn-check" id="toppings-chispas" name="toppings" value="chispas" data-extra="0" data-max="" autocomplete="off">
+            <label class="pc-chip" for="toppings-chispas">Chispas</label>
+            <input type="checkbox" class="btn-check" id="toppings-oreo" name="toppings" value="oreo" data-extra="1500" data-max="" checked autocomplete="off">
+            <label class="pc-chip" for="toppings-oreo">Oreo <span class="pc-chip__extra">+$1.500</span></label>
+            <input type="checkbox" class="btn-check" id="toppings-brownie" name="toppings" value="brownie" data-extra="2000" data-max="" autocomplete="off">
+            <label class="pc-chip" for="toppings-brownie">Brownie <span class="pc-chip__extra">+$2.000</span></label>
+            <input type="checkbox" class="btn-check" id="toppings-frutas" name="toppings" value="frutas" data-extra="2000" data-max="" autocomplete="off">
+            <label class="pc-chip" for="toppings-frutas">Frutas <span class="pc-chip__extra">+$2.000</span></label>
+            </div>
+          </fieldset>
+          </div>
+            <div class="d-flex justify-content-between align-items-end">
+              <label class="pc-group__title" for="modal-nota">Notas del pedido (opcional)</label>
+              <span class="pc-counter" id="modal-contador">0/200</span>
+            </div>
+            <textarea id="modal-nota" class="form-control form-control-soft mt-2" rows="3" maxlength="200" placeholder="Ej.: sin nueces, poco azúcar..."></textarea>
+            <div id="modal-alerta" class="alert alert-success mt-3 mb-0 d-none" role="status"></div>
+          </div>
+          <div class="modal-footer">
+            <div class="d-flex align-items-center gap-3">
+              <button type="button" class="pc-qty__btn" id="modal-menos" aria-label="Quitar uno" disabled><svg class="lucide lucide-minus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path></svg></button>
+              <span class="pc-qty__value" id="modal-cantidad" aria-live="polite">1</span>
+              <button type="button" class="pc-qty__btn" id="modal-mas" aria-label="Agregar uno"><svg class="lucide lucide-plus" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="M12 5v14"></path></svg></button>
+            </div>
+            <button type="button" class="btn btn-primary btn-pc" id="modal-agregar">Agregar al carrito · $10.000</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="pc-footer">
+  <div class="pc-footer__inner">
+    <div class="pc-footer__brand">
+      <p class="pc-footer__name">Panda Cream</p>
+      <p class="pc-footer__text">Hecho con amor, servido con una sonrisa.</p>
+    </div>
+    <ul class="pc-footer__info">
+      <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+      <li><a href="contacto.html">Contáctanos</a></li>
+    </ul>
+    <div class="pc-footer__social">
+      <div class="pc-footer__follow">
+        <p class="pc-footer__name">Síguenos</p>
+        <p class="pc-footer__text">@PandaCream</p>
+      </div>
+      <a href="#" class="pc-footer__text">Instagram</a>
+      <a href="#" class="pc-footer__text">Facebook</a>
+      <a href="#" class="pc-footer__text">Tiktok</a>
+    </div>
+  </div>
+</footer>
+
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
